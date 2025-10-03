@@ -20,7 +20,7 @@ class MainActivity : ComponentActivity() {
                 Surface(
                     modifier = Modifier
                         .fillMaxSize()
-                        .padding(vertical = 15.dp)
+                        .padding(vertical = 16.dp)
                 ){
                     ListaCampeones(
 

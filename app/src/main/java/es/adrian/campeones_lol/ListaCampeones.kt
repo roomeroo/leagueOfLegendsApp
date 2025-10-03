@@ -1,11 +1,15 @@
 package es.adrian.campeones_lol
 
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.unit.dp
 import es.adrian.campeones_lol.ui.theme.Campeon
 import es.adrian.campeones_lol.ui.theme.crearComponenteCampeon
@@ -38,8 +42,14 @@ fun ListaCampeones(
         ){
             campeon -> crearComponenteCampeon(
                 campeon = campeon,
-                modifier = Modifier.padding(16.dp)
+                modifier = Modifier
+                    .padding(16.dp)
                     .fillMaxWidth()
+                    .border(
+                        width = 1.dp,
+                        color = colorResource(R.color.black),
+                        shape = RoundedCornerShape(40.dp)
+                    )
             )
         }
     }
